@@ -1,0 +1,9 @@
+[gd_scene load_steps=2 format=3 uid="uid://c6ys0he1jvv8m"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_iea8l"]
+
+[node name="Area2D" type="Area2D"]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(318, 158)
+shape = SubResource("CircleShape2D_iea8l")
